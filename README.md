@@ -146,20 +146,8 @@ git push -u origin main
 
 We created this Driving School web application to make driving school information and management easier. The system is built as a web-based application, so users can access it through a browser. We used Node.js packages for the project setup, and we included `bcryptjs` to support secure password handling. We also added a `.gitignore` file to protect unnecessary and private files from being uploaded to GitHub. Finally, we uploaded the project to GitHub so it can be stored, shared, and updated easily.
 
----
 
-## Sinhala + English Explanation
-
-### English
 
 This project is a Driving School web application. It helps manage driving school details in a simple way. We used npm to manage packages and `bcryptjs` for password security. The `.gitignore` file is used to stop unnecessary files from uploading to GitHub.
 
-### Sinhala
 
-මෙම project එක Driving School web application එකක්. Driving school එකේ details simple විදිහට manage කරන්න මේ system එක use කරන්න පුළුවන්. Project packages manage කරන්න npm use කරලා තියෙනවා. Password security සඳහා `bcryptjs` use කරලා තියෙනවා. GitHub එකට unnecessary files upload නොවෙන්න `.gitignore` file එක use කරලා තියෙනවා.
-
----
-
-## Author
-
-Created by: Danuja Dewshan
